@@ -1,0 +1,6 @@
+# Python 依赖清单
+# 使用 pip install -r requirements.txt 进行安装
+
+# 基础库无需额外安装，如需对接真实米家协议，建议安装 python-miio
+# python-miio==0.5.12
+requests==2.31.0
